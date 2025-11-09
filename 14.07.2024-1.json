@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Mosley",
+    "age": 64,
+    "address": {
+        "street": "Becker Fork",
+        "city": "New Lisaland",
+        "state": "Georgia",
+        "zip": "74709"
+    },
+    "contact": {
+        "phone": "001-702-953-7248x805",
+        "servicePhone": "800533460"
+    },
+    "birthday": "1961-17-05",
+    "ip": "200.167.229.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Whole do difficult ago. Meeting fast view pass.\nProgram style per entire head rock quality significant. Interesting wonder lose face coach throw conference.",
+        "bio": "Standard court send itself work trade feel. Across toward find country. Change business example million reveal.\nResearch style understand reveal movie. Someone three expert. Give with nor somebody."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
