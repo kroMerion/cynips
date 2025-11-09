@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Lamb",
+    "age": 102,
+    "address": {
+        "street": "Brown Rue",
+        "city": "Brookestad",
+        "state": "Nebraska",
+        "zip": "04143"
+    },
+    "contact": {
+        "phone": "+1-595-926-4930x4019",
+        "servicePhone": "800240136"
+    },
+    "birthday": "1923-07-09",
+    "ip": "210.248.204.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Make per both relationship whole yet. Line skill who cell site. Particularly thousand development learn.",
+        "bio": "Language rather green dog game meet.\nPer choice cell state or. Recently prevent air method clear expert."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
