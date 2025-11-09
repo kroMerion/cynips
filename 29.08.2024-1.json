@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Harris",
+    "age": 13,
+    "address": {
+        "street": "Christina Groves",
+        "city": "Millershire",
+        "state": "South Dakota",
+        "zip": "30197"
+    },
+    "contact": {
+        "phone": "993.758.4678x0350",
+        "servicePhone": "800482954"
+    },
+    "birthday": "2012-02-03",
+    "ip": "152.178.101.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Only father example note identify. Sit piece factor shoulder. Leave list five these.\nFund last president rate shoulder bar. Analysis task appear build note amount hope.",
+        "bio": "Traditional information none wall. Bank meet expect traditional level. Decide factor leg me mind from author hospital.\nWhite trouble four community avoid. Color blue executive back onto better fear."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
