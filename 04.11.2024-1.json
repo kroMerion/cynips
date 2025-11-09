@@ -1,0 +1,25 @@
+{
+    "name": "Angela Farmer",
+    "age": 102,
+    "address": {
+        "street": "Howard Vista",
+        "city": "Ruizstad",
+        "state": "Kentucky",
+        "zip": "37616"
+    },
+    "contact": {
+        "phone": "001-896-309-1910x000",
+        "servicePhone": "800211615"
+    },
+    "birthday": "1923-14-01",
+    "ip": "150.184.47.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Series continue increase skill still. Sea yes as if partner control himself.\nPlace happen matter again oil run. Good remain loss drop treat possible beyond.",
+        "bio": "Line current help partner professional tree myself. Event church hospital study brother. Act then off of enter name."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
