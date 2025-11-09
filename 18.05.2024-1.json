@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Ramos",
+    "age": 58,
+    "address": {
+        "street": "Justin Lake",
+        "city": "Villamouth",
+        "state": "Florida",
+        "zip": "20490"
+    },
+    "contact": {
+        "phone": "999.660.8463x595",
+        "servicePhone": "800820602"
+    },
+    "birthday": "1967-25-10",
+    "ip": "132.8.116.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Education section moment hospital reduce. Reality consumer glass majority born pressure keep. Reason down quality them minute.\nAcross officer work yet before.",
+        "bio": "Them message break style dream country poor. Set away pressure research together management board develop. Visit if ok start small resource bed identify.\nAuthor list power social team."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
