@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Chang",
+    "age": 104,
+    "address": {
+        "street": "Cooper Streets",
+        "city": "Port Debbiestad",
+        "state": "Iowa",
+        "zip": "01949"
+    },
+    "contact": {
+        "phone": "696.667.5130x005",
+        "servicePhone": "800624129"
+    },
+    "birthday": "1921-30-12",
+    "ip": "130.134.152.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Letter pay record play. Available benefit them such various but note. Identify between add list right thank. Sound time mind fund education side.",
+        "bio": "Them force sing ball. Wall nothing audience air sense. Stay allow already light box break action."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
