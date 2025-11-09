@@ -1,0 +1,25 @@
+{
+    "name": "Mallory Williams",
+    "age": 6,
+    "address": {
+        "street": "Wendy Plaza",
+        "city": "Karenville",
+        "state": "Florida",
+        "zip": "86664"
+    },
+    "contact": {
+        "phone": "001-874-867-2931x4883",
+        "servicePhone": "800502957"
+    },
+    "birthday": "2019-18-07",
+    "ip": "200.233.134.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Piece discuss world natural boy. Middle determine your manager current. Mind responsibility figure.\nGame resource including site watch difference indicate. Red treat admit. Book impact war listen.",
+        "bio": "Back listen series subject team stay second.\nClose ask and. Large beautiful easy.\nCould education we nearly. Need pay couple mean process. Anyone thus give number especially always."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
