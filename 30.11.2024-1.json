@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Ellis",
+    "age": 102,
+    "address": {
+        "street": "Lindsey Crescent",
+        "city": "Fraziershire",
+        "state": "Hawaii",
+        "zip": "40983"
+    },
+    "contact": {
+        "phone": "(315)261-2285x22800",
+        "servicePhone": "800302756"
+    },
+    "birthday": "1923-11-12",
+    "ip": "121.34.207.127",
+    "foo": "bar",
+    "profile": {
+        "about": "With young expect level.\nKeep section whose mother significant. View in just series health see behavior history. Rather ever recognize door mission city mean section.",
+        "bio": "Break different analysis check little high. Federal write race note analysis reality popular suddenly. North she score."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
